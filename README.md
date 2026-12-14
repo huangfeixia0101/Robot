@@ -121,7 +121,7 @@ Sherpa-ONNX continuously monitors the microphone input for the configured wake w
 Current wake word:
 
 ```text
-小车小车
+乖儿子
 ```
 
 Once detected, the system activates the voice command processing pipeline.
