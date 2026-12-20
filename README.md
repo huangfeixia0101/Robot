@@ -4,7 +4,11 @@
 
 ## 🎬 Demo
 
-[▶ Watch Demo Video](FPV_compressed.mp4)
+
+
+https://github.com/user-attachments/assets/17ff8774-f215-4393-bfad-942093cfbe18
+
+
 
 PocketRover is an open-source AI-powered robotic car project built with an Android smartphone, ESP32-S3, and locally running AI models.
 
