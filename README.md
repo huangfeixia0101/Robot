@@ -2,7 +2,9 @@
 
 ### An AI-Powered Voice-Controlled and FPV Robot Car
 
+## 🎬 Demo
 
+[▶ Watch Demo Video](FPV_compressed.mp4)
 
 PocketRover is an open-source AI-powered robotic car project built with an Android smartphone, ESP32-S3, and locally running AI models.
 
